@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "program010a-reverze-pole/1.0.0": {
+        "runtime": {
+          "program010a-reverze-pole.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "program010a-reverze-pole/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,15 @@
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\bin\Debug\net10.0\program010a-reverze-pole.exe
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\bin\Debug\net10.0\program010a-reverze-pole.deps.json
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\bin\Debug\net10.0\program010a-reverze-pole.runtimeconfig.json
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\bin\Debug\net10.0\program010a-reverze-pole.dll
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\bin\Debug\net10.0\program010a-reverze-pole.pdb
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\program010a-reverze-pole.GeneratedMSBuildEditorConfig.editorconfig
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\program010a-reverze-pole.AssemblyInfoInputs.cache
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\program010a-reverze-pole.AssemblyInfo.cs
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\program010a-reverze-pole.csproj.CoreCompileInputs.cache
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\program010a-reverze-pole.sourcelink.json
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\program010a-reverze-pole.dll
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\refint\program010a-reverze-pole.dll
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\program010a-reverze-pole.pdb
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\program010a-reverze-pole.genruntimeconfig.cache
+C:\aaa\dc-is-2026-sk1\IS-Programy\program010a-reverze-pole\obj\Debug\net10.0\ref\program010a-reverze-pole.dll
