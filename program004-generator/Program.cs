@@ -4,90 +4,64 @@ class Program
 {
     static void Main()
     {
-        // ==========================================================
-        // ČÁST 1: GENERÁTOR
-        // (tuhle část uložte jako základ: program000b-generator)
-        // ==========================================================
 
-        // 1) Vstupy od uživatele
-        Console.Write("Počet čísel: ");
-        int pocet = int.Parse(Console.ReadLine()!);
+        string again = "a";
 
-        Console.Write("Dolní mez: ");
-        int dolniMez = int.Parse(Console.ReadLine()!);
-
-        Console.Write("Horní mez: ");
-        int horniMez = int.Parse(Console.ReadLine()!);
-
-        // Kontrola vstupů: aby program nespadl na nesmyslných hodnotách
-        if (pocet <= 0 || dolniMez > horniMez)
+        // Řídící cyklus programu
+        // ToLower() převede vstup na malá písmena, takže program pokračuje při zadání "a" i "A"  
+        // Jakýkoli jiný vstup program ukončí
+        while(again.ToLower() == "a" )
         {
-            Console.WriteLine("Špatné vstupy: počet musí být větší než 0 a dolní mez nesmí být větší než horní.");
-            return;
+            // Vymazání konzole
+            Console.Clear();
+            
+            // Hlavička programu
+            Console.WriteLine("*************************************");
+            Console.WriteLine("***********Generator cisel***********");
+            Console.WriteLine("*************************************");
+            Console.WriteLine("************** Cordy ****************");
+            Console.WriteLine("*************************************");
+            Console.WriteLine();
+            Console.WriteLine();
+
+            // Načtení první hodnoty 
+            Console.Write("Zadejte číslo (celé číslo): ");
+            int aaa;
+            while(!int.TryParse(Console.ReadLine(), out aaa)) {
+                Console.Write("Nezadali jste celé číslo. Zadejte číslo znovu: ");
+            }
+
+            // Načtení druhé hodnoty řady
+            Console.Write("Zadejte další číslo (celé číslo): ");
+            int bbb;
+            while(!int.TryParse(Console.ReadLine(), out bbb)) {
+                Console.Write("Nezadali jste celé číslo. Zadejte druhé číslo znovu: ");
+            }
+
+            // Rekapitulace zadaných hodnot
+            Console.WriteLine();
+            Console.WriteLine("=============================");
+            Console.WriteLine($"První číslo: {aaa}; Další číslo: {bbb};");
+            Console.WriteLine("=============================");
+            Console.WriteLine();
+            Console.WriteLine();
+
+            // Zde budeme pokračovat konkrétním algoritmem
+            
+
+            // Dotaz směrem k uživateli na opakování
+            Console.WriteLine();
+            Console.WriteLine();
+            Console.WriteLine("Pro opakování programu stislněte klávesu a. Následně potvrďte klávesou Enter. ");
+            Console.WriteLine("Jakokouli jinou klávesou program ukončíte.");
+            Console.WriteLine();
+            Console.Write("Chcete program spustit znovu? ");
+            again = Console.ReadLine() ?? "";
+
+
+            
+
+
         }
-
-        // 2) Generování čísel do pole
-        Random nahoda = new Random();
-        int[] cisla = new int[pocet];
-
-        for (int i = 0; i < pocet; i++)
-        {
-            // Next(a, b) vrací číslo od a do b-1, proto horniMez + 1
-            cisla[i] = nahoda.Next(dolniMez, horniMez + 1);
-        }
-
-        // 3) Výpis čísel
-        Console.WriteLine();
-        Console.WriteLine("Vygenerovaná čísla:");
-        foreach (int cislo in cisla)
-        {
-            Console.Write($"{cislo} ");
-        }
-        Console.WriteLine();
-
-        // ==========================================================
-        // ČÁST 2: kladná / záporná / nulová a sudá / lichá
-        // ==========================================================
-
-        int kladna = 0;
-        int zaporna = 0;
-        int nulova = 0;
-        int suda = 0;
-        int licha = 0;
-
-        foreach (int cislo in cisla)
-        {
-            // znaménko: každé číslo spadne právě do jedné přihrádky
-            if (cislo > 0)
-            {
-                kladna++;
-            }
-            else if (cislo < 0)
-            {
-                zaporna++;
-            }
-            else
-            {
-                nulova++;
-            }
-
-            // parita: zbytek po dělení dvěma
-            // pozor: v C# je -3 % 2 rovno -1, proto se ptáme na == 0 a ne na == 1
-            if (cislo % 2 == 0)
-            {
-                suda++;
-            }
-            else
-            {
-                licha++;
-            }
-        }
-
-        Console.WriteLine();
-        Console.WriteLine($"Kladných: {kladna}");
-        Console.WriteLine($"Záporných: {zaporna}");
-        Console.WriteLine($"Nulových: {nulova}");
-        Console.WriteLine($"Sudých: {suda}");
-        Console.WriteLine($"Lichých: {licha}");
     }
 }
