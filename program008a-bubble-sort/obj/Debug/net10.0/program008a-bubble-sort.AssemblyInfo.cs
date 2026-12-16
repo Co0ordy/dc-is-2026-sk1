@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("program008a-bubble-sort")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4802e682d7375cbfa27750183c7f84ab4f7774d1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba8947242ca94bc668289aca8104c8c604d69ef7")]
 [assembly: System.Reflection.AssemblyProductAttribute("program008a-bubble-sort")]
 [assembly: System.Reflection.AssemblyTitleAttribute("program008a-bubble-sort")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

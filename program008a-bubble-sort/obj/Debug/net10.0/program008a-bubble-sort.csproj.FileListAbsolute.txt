@@ -1,0 +1,15 @@
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.exe
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.deps.json
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.runtimeconfig.json
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.dll
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.pdb
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.GeneratedMSBuildEditorConfig.editorconfig
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.AssemblyInfoInputs.cache
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.AssemblyInfo.cs
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.csproj.CoreCompileInputs.cache
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.sourcelink.json
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.dll
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\refint\program008a-bubble-sort.dll
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.pdb
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.genruntimeconfig.cache
+C:\aaa\dc-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\ref\program008a-bubble-sort.dll
