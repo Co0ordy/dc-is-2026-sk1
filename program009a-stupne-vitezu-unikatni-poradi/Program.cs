@@ -9,7 +9,7 @@ while (again.ToLower() == "a")
     Console.WriteLine("*************************************************");
     Console.WriteLine("******* Stupně vítězů - Bubble sort (DESC) ******");
     Console.WriteLine("*************************************************");
-    Console.WriteLine("***************** Tomáš Žižka *******************");
+    Console.WriteLine("******************* Cooordy *********************");
     Console.WriteLine("*************************************************");
     Console.WriteLine();
     Console.WriteLine();
