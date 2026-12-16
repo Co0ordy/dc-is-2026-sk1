@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\program002b-soucet-cifer.csproj": {}
+    "C:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\program002b-soucet-cifer.csproj": {}
   },
   "projects": {
-    "c:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\program002b-soucet-cifer.csproj": {
+    "C:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\program002b-soucet-cifer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\program002b-soucet-cifer.csproj",
+        "projectUniqueName": "C:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\program002b-soucet-cifer.csproj",
         "projectName": "program002b-soucet-cifer",
-        "projectPath": "c:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\program002b-soucet-cifer.csproj",
+        "projectPath": "C:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\program002b-soucet-cifer.csproj",
         "packagesPath": "C:\\Users\\danie\\.nuget\\packages\\",
-        "outputPath": "c:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\obj\\",
+        "outputPath": "C:\\aaa\\dc-is-2026-sk1\\IS-Programy\\program002b-soucet-cifer\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\danie\\AppData\\Roaming\\NuGet\\NuGet.Config"
