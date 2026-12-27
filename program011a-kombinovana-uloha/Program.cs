@@ -13,7 +13,7 @@ while (again.ToLower() == "a")
     Console.WriteLine("*************************************************");
     Console.WriteLine("***** Kombinovaná úloha (Zkušební zadání) *******");
     Console.WriteLine("*************************************************");
-    Console.WriteLine("***************** Tomáš Žižka *******************");
+    Console.WriteLine("******************* Cooordy *********************");
     Console.WriteLine("*************************************************");
     Console.ResetColor();
     Console.WriteLine();
